@@ -1,0 +1,2 @@
+# Walbreakerai
+Jailbreak gemini
